@@ -526,7 +526,7 @@ export const defaultPortfolio: PortfolioData = {
       institution: "Government Engineering College, Munger",
       affiliation: "Bihar Engineering University, Patna",
       year: "2023 - 2026",
-      detail: "Current CGPA: 8.68",
+      detail: "CGPA: 8.64",
     },
     {
       title: "Diploma - Computer Science and Engineering",
